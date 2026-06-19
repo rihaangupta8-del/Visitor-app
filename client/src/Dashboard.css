@@ -1,0 +1,2644 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #020617;
+  color: #f8fafc;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.adminLoginScreen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(124, 58, 237, 0.28), transparent 32%),
+    radial-gradient(circle at 80% 15%, rgba(14, 165, 233, 0.2), transparent 28%),
+    #020617;
+}
+
+.adminLoginCard {
+  width: min(420px, 100%);
+  padding: 34px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 22px;
+  background: rgba(15, 23, 42, 0.82);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(20px);
+}
+
+.loginBadge {
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 22px;
+  border-radius: 18px;
+  color: #a78bfa;
+  background: rgba(124, 58, 237, 0.18);
+  box-shadow: 0 0 35px rgba(124, 58, 237, 0.28);
+}
+
+.adminLoginCard h1 {
+  margin: 0 0 8px;
+  font-size: 30px;
+}
+
+.adminLoginCard p,
+.adminLoginCard label {
+  color: #94a3b8;
+}
+
+.adminLoginCard label {
+  display: block;
+  margin: 18px 0 8px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.adminLoginCard input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 12px;
+  outline: none;
+  color: #fff;
+  background: rgba(2, 6, 23, 0.72);
+}
+
+.loginModeTabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 20px;
+  padding: 6px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 14px;
+  background: rgba(2, 6, 23, 0.42);
+}
+
+.adminLoginCard .loginModeTabs button {
+  width: 100%;
+  height: 38px;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  color: #94a3b8;
+  font-size: 12px;
+  background: transparent;
+  box-shadow: none;
+}
+
+.adminLoginCard .loginModeTabs button.active {
+  color: #fff;
+  border-color: rgba(56, 189, 248, 0.24);
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.82), rgba(37, 99, 235, 0.82));
+}
+
+.adminLoginCard button {
+  width: 100%;
+  height: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+  border: 0;
+  border-radius: 12px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 800;
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+}
+
+.loginError {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 12px;
+  color: #fecaca;
+  background: rgba(239, 68, 68, 0.16);
+}
+
+.loginHint {
+  margin-top: 18px;
+  padding: 13px 14px;
+  border: 1px solid rgba(37, 99, 235, 0.24);
+  border-radius: 14px;
+  color: #bfdbfe;
+  font-size: 13px;
+  line-height: 1.5;
+  background: rgba(37, 99, 235, 0.12);
+}
+
+.adminShell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  color: #e5f0ff;
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.12), transparent 28%),
+    radial-gradient(circle at top right, rgba(124, 58, 237, 0.1), transparent 28%),
+    #020617;
+}
+
+.adminShell:not(.lightMode) .brandBlock h2,
+.adminShell:not(.lightMode) .brandBlock p,
+.adminShell:not(.lightMode) .brandText h2,
+.adminShell:not(.lightMode) .brandText p {
+  color: #f8fafc;
+}
+
+.adminShell:not(.lightMode) .topbar,
+.adminShell:not(.lightMode) .pageHeader,
+.adminShell:not(.lightMode) .metricCard,
+.adminShell:not(.lightMode) .chartPanel,
+.adminShell:not(.lightMode) .contentPanel,
+.adminShell:not(.lightMode) .employeeCard,
+.adminShell:not(.lightMode) .reportCard,
+.adminShell:not(.lightMode) .earlyPassCard,
+.adminShell:not(.lightMode) .emptyPassState,
+.adminShell:not(.lightMode) .adminTable,
+.adminShell:not(.lightMode) .globalSearch {
+  border-color: rgba(148, 163, 184, 0.18);
+  color: #e5f0ff;
+  background: rgba(15, 23, 42, 0.86);
+}
+
+.adminShell:not(.lightMode) h1,
+.adminShell:not(.lightMode) h2,
+.adminShell:not(.lightMode) h3,
+.adminShell:not(.lightMode) h4,
+.adminShell:not(.lightMode) strong,
+.adminShell:not(.lightMode) label,
+.adminShell:not(.lightMode) .visitorCell strong,
+.adminShell:not(.lightMode) .metricCard h2,
+.adminShell:not(.lightMode) .chartHeader h3,
+.adminShell:not(.lightMode) .panelHeader h3,
+.adminShell:not(.lightMode) .reportCard h2 {
+  color: #f8fafc;
+}
+
+.adminShell:not(.lightMode) p,
+.adminShell:not(.lightMode) small,
+.adminShell:not(.lightMode) span,
+.adminShell:not(.lightMode) .chartHeader span,
+.adminShell:not(.lightMode) .panelHeader p,
+.adminShell:not(.lightMode) .metricCard p,
+.adminShell:not(.lightMode) .reportCard p,
+.adminShell:not(.lightMode) .adminTable td {
+  color: #cbd5e1;
+}
+
+.forgotPasswordBox {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 14px;
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 14px;
+  background: rgba(14, 165, 233, 0.1);
+}
+
+.forgotPasswordBox strong {
+  color: #e0f2fe;
+}
+
+.forgotPasswordBox p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.adminLoginCard .forgotPasswordBox button {
+  margin-top: 4px;
+  height: 42px;
+  background: linear-gradient(135deg, #0ea5e9, #2563eb);
+}
+
+.adminShell:not(.lightMode) input,
+.adminShell:not(.lightMode) select,
+.adminShell:not(.lightMode) textarea {
+  border-color: rgba(148, 163, 184, 0.2);
+  color: #f8fafc;
+  background: rgba(2, 6, 23, 0.7);
+}
+
+.adminShell.lightMode {
+  color: #0f172a;
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.12), transparent 26%),
+    radial-gradient(circle at top right, rgba(124, 58, 237, 0.1), transparent 26%),
+    #f8fafc;
+}
+
+.adminShell.dashboardTheme-blue.lightMode {
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.18), transparent 26%),
+    radial-gradient(circle at top right, rgba(14, 165, 233, 0.12), transparent 26%),
+    #f8fbff;
+}
+
+.adminShell.dashboardTheme-green.lightMode {
+  background:
+    radial-gradient(circle at top left, rgba(20, 184, 166, 0.18), transparent 26%),
+    radial-gradient(circle at top right, rgba(34, 197, 94, 0.12), transparent 26%),
+    #f8fffc;
+}
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  padding: 26px 16px;
+  border-right: 1px solid rgba(148, 163, 184, 0.12);
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.98), rgba(2, 6, 23, 0.96));
+}
+
+.lightMode .sidebar {
+  border-right-color: rgba(15, 23, 42, 0.08);
+  background: linear-gradient(180deg, #ffffff, #eef2ff);
+}
+
+.brandBlock {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px 28px;
+}
+
+.brandIcon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  color: #a78bfa;
+  background: rgba(124, 58, 237, 0.16);
+}
+
+.brandBlock h2 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.lightMode .brandBlock h2,
+.lightMode .pageHeader h1,
+.lightMode .panelHeader h3,
+.lightMode .metricCard h2,
+.lightMode .visitorCell strong,
+.lightMode .employeeCard h3,
+.lightMode .reportCard h2 {
+  color: #0f172a;
+}
+
+.brandBlock p {
+  margin: 3px 0 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.sideNav {
+  display: grid;
+  gap: 8px;
+}
+
+.sideNav button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 14px;
+  border: 0;
+  border-radius: 10px;
+  color: #cbd5e1;
+  cursor: pointer;
+  text-align: left;
+  background: transparent;
+}
+
+.lightMode .sideNav button {
+  color: #475569;
+}
+
+.sideNav button:hover,
+.sideNav button.active {
+  color: #fff;
+  background: linear-gradient(135deg, #4f46e5, #5b21b6);
+  box-shadow: 0 12px 32px rgba(79, 70, 229, 0.26);
+}
+
+.upgradeBox {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 28px;
+  padding: 20px;
+  border: 1px solid rgba(124, 58, 237, 0.38);
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(49, 46, 129, 0.88), rgba(30, 41, 59, 0.82));
+}
+
+.upgradeBox h3 {
+  margin: 0 0 8px;
+}
+
+.upgradeBox p {
+  margin: 0 0 16px;
+  color: #cbd5e1;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.upgradeBox button {
+  width: 100%;
+  padding: 11px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 700;
+  background: #6d28d9;
+}
+
+.adminMain {
+  min-width: 0;
+  padding: 22px 28px 36px;
+}
+
+.lightMode .adminMain {
+  background: transparent;
+}
+
+.topbar {
+  display: grid;
+  grid-template-columns: 42px minmax(260px, 560px) auto;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.menuBtn,
+.topActions button,
+.refreshBtn {
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  color: #cbd5e1;
+  cursor: pointer;
+  background: rgba(15, 23, 42, 0.72);
+}
+
+.lightMode .menuBtn,
+.lightMode .topActions button,
+.lightMode .refreshBtn,
+.lightMode .datePill {
+  color: #334155;
+  border-color: rgba(15, 23, 42, 0.1);
+  background: rgba(255, 255, 255, 0.84);
+}
+
+.menuBtn,
+.topActions button {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+}
+
+.globalSearch {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.72);
+}
+
+.lightMode .globalSearch {
+  border-color: rgba(15, 23, 42, 0.1);
+  background: rgba(255, 255, 255, 0.86);
+}
+
+.globalSearch input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  color: #fff;
+  background: transparent;
+}
+
+.lightMode .globalSearch input {
+  color: #0f172a;
+}
+
+.globalSearch input::placeholder {
+  color: #64748b;
+}
+
+.topActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.topActions button {
+  position: relative;
+}
+
+.topActions span {
+  position: absolute;
+  top: -6px;
+  right: -4px;
+  min-width: 18px;
+  height: 18px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 10px;
+  background: #6d28d9;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.pageHeader h1 {
+  margin: 0 0 6px;
+  font-size: 30px;
+}
+
+.pageHeader p {
+  margin: 0;
+  color: #94a3b8;
+}
+
+.datePill,
+.livePill,
+.refreshBtn {
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 14px;
+  border-radius: 11px;
+  color: #cbd5e1;
+}
+
+.livePill {
+  border: 1px solid rgba(34, 197, 94, 0.24);
+  color: #86efac;
+  font-weight: 800;
+  background: rgba(22, 163, 74, 0.12);
+}
+
+.livePill.reconnecting,
+.livePill.connecting {
+  border-color: rgba(245, 158, 11, 0.28);
+  color: #facc15;
+  background: rgba(245, 158, 11, 0.12);
+}
+
+.livePill span {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: currentColor;
+  box-shadow: 0 0 14px currentColor;
+}
+
+.refreshBtn {
+  font-weight: 700;
+}
+
+.dashboardModeBanner {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+  padding: 18px;
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  border-radius: 18px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(239, 246, 255, 0.86));
+  box-shadow: 0 18px 48px rgba(15, 23, 42, 0.07);
+}
+
+.dashboardModeBanner.red {
+  border-color: rgba(239, 68, 68, 0.18);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.94), rgba(254, 242, 242, 0.9));
+}
+
+.dashboardModeBanner.green {
+  border-color: rgba(20, 184, 166, 0.18);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.94), rgba(240, 253, 250, 0.9));
+}
+
+.dashboardModeBanner.purple {
+  border-color: rgba(124, 58, 237, 0.18);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.94), rgba(245, 243, 255, 0.9));
+}
+
+.modeBannerIcon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  color: #fff;
+  font-size: 22px;
+  background: linear-gradient(135deg, #2563eb, #14b8a6);
+  box-shadow: 0 18px 34px rgba(37, 99, 235, 0.18);
+}
+
+.dashboardModeBanner.red .modeBannerIcon {
+  background: linear-gradient(135deg, #ef4444, #f97316);
+  box-shadow: 0 18px 34px rgba(239, 68, 68, 0.18);
+}
+
+.dashboardModeBanner.purple .modeBannerIcon {
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+}
+
+.dashboardModeBanner span {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.dashboardModeBanner h2 {
+  margin: 4px 0;
+  color: #0f172a;
+  font-size: 20px;
+}
+
+.dashboardModeBanner p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.dashboardModeBanner button {
+  min-height: 42px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 12px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 900;
+  background: linear-gradient(135deg, #2563eb, #14b8a6);
+}
+
+.adminShell:not(.lightMode) .dashboardModeBanner {
+  border-color: rgba(148, 163, 184, 0.18);
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.adminShell:not(.lightMode) .dashboardModeBanner h2 {
+  color: #f8fafc;
+}
+
+.adminShell:not(.lightMode) .dashboardModeBanner p {
+  color: #cbd5e1;
+}
+
+.spinning {
+  animation: spin 0.8s linear infinite;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(160px, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.metricCard,
+.chartPanel,
+.contentPanel,
+.employeeCard,
+.reportCard {
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.72);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+.lightMode .metricCard,
+.lightMode .chartPanel,
+.lightMode .contentPanel,
+.lightMode .employeeCard,
+.lightMode .reportCard {
+  border-color: rgba(15, 23, 42, 0.1);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 34px rgba(15, 23, 42, 0.06);
+}
+
+.metricCard {
+  display: flex;
+  gap: 15px;
+  min-height: 112px;
+  padding: 18px;
+}
+
+.metricIcon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border-radius: 14px;
+  font-size: 22px;
+}
+
+.metricCard p {
+  margin: 0 0 8px;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.metricCard h2 {
+  margin: 0;
+  font-size: 27px;
+}
+
+.metricCard span {
+  display: block;
+  margin-top: 6px;
+  color: #22c55e;
+  font-size: 11px;
+}
+
+.purple .metricIcon,
+.insightCard.purple .insightIcon {
+  color: #a78bfa;
+  background: rgba(124, 58, 237, 0.22);
+  box-shadow: 0 0 30px rgba(124, 58, 237, 0.2);
+}
+
+.blue .metricIcon,
+.insightCard.blue .insightIcon {
+  color: #38bdf8;
+  background: rgba(14, 165, 233, 0.2);
+  box-shadow: 0 0 30px rgba(14, 165, 233, 0.16);
+}
+
+.green .metricIcon,
+.insightCard.green .insightIcon {
+  color: #34d399;
+  background: rgba(22, 163, 74, 0.18);
+  box-shadow: 0 0 30px rgba(22, 163, 74, 0.16);
+}
+
+.orange .metricIcon {
+  color: #f59e0b;
+  background: rgba(245, 158, 11, 0.18);
+}
+
+.red .metricIcon {
+  color: #f87171;
+  background: rgba(239, 68, 68, 0.18);
+}
+
+.chartsGrid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.analyticsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(320px, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.analyticsSummaryGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(160px, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.chartPanel,
+.contentPanel {
+  min-width: 0;
+  padding: 18px;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.panelHeader h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.panelHeader span,
+.panelHeader button {
+  color: #a78bfa;
+  font-size: 12px;
+}
+
+.panelHeader button {
+  border: 0;
+  cursor: pointer;
+  background: transparent;
+}
+
+.bottomGrid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 16px;
+}
+
+.tableShell {
+  overflow-x: auto;
+}
+
+.adminTable {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+}
+
+.adminTable th {
+  padding: 12px 10px;
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.adminTable td {
+  padding: 12px 10px;
+  border-top: 1px solid rgba(148, 163, 184, 0.08);
+  color: #e2e8f0;
+  font-size: 13px;
+}
+
+.lightMode .adminTable td {
+  color: #334155;
+  border-top-color: rgba(15, 23, 42, 0.08);
+}
+
+.visitorCell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.visitorCell strong {
+  display: block;
+  color: #fff;
+}
+
+.visitorCell span {
+  display: block;
+  margin-top: 3px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.avatar {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: 800;
+  background: linear-gradient(135deg, #7c3aed, #0ea5e9);
+}
+
+.statusBadge {
+  display: inline-flex;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.statusBadge.Approved {
+  color: #22c55e;
+  background: rgba(34, 197, 94, 0.14);
+}
+
+.statusBadge.Waiting {
+  color: #f59e0b;
+  background: rgba(245, 158, 11, 0.14);
+}
+
+.statusBadge.Rejected {
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.14);
+}
+
+.statusSelect {
+  min-width: 112px;
+  height: 34px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  outline: 0;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.statusSelect.Approved {
+  color: #22c55e;
+  background: rgba(34, 197, 94, 0.14);
+}
+
+.statusSelect.Waiting {
+  color: #f59e0b;
+  background: rgba(245, 158, 11, 0.14);
+}
+
+.statusSelect.Rejected {
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.14);
+}
+
+.statusSelect.Checked {
+  color: #38bdf8;
+  background: rgba(14, 165, 233, 0.14);
+}
+
+.statusSelect option {
+  color: #0f172a;
+}
+
+.overstayRow {
+  outline: 1px solid rgba(239, 68, 68, 0.42);
+  background: rgba(127, 29, 29, 0.22);
+  animation: overstayPulse 1.2s infinite;
+}
+
+.overstayMiniBadge {
+  width: fit-content;
+  margin-top: 5px;
+  padding: 4px 7px;
+  border-radius: 7px;
+  color: #fecaca;
+  font-size: 10px;
+  font-weight: 900;
+  background: rgba(239, 68, 68, 0.22);
+}
+
+.actionBtns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.roomAssignSelect,
+.availabilitySelect {
+  min-height: 32px;
+  padding: 0 10px;
+  border: 1px solid rgba(37, 99, 235, 0.16);
+  border-radius: 9px;
+  color: #0f172a;
+  background: #fff;
+}
+
+.welcomeBackBadge {
+  width: fit-content;
+  margin-top: 5px;
+  padding: 4px 7px;
+  border-radius: 999px;
+  color: #075985;
+  font-size: 10px;
+  font-weight: 900;
+  background: #e0f2fe;
+}
+
+.iconAction {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  border-radius: 9px;
+  cursor: pointer;
+  color: #cbd5e1;
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.lightMode .iconAction {
+  background: #f8fafc;
+  border-color: rgba(15, 23, 42, 0.12);
+}
+
+.iconAction.approve {
+  color: #22c55e;
+}
+
+.iconAction.reject {
+  color: #ef4444;
+}
+
+.iconAction.view {
+  color: #94a3b8;
+}
+
+.insightCard {
+  display: flex;
+  gap: 14px;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  background: rgba(30, 41, 59, 0.58);
+}
+
+.lightMode .insightCard {
+  background: #f8fafc;
+}
+
+.insightIcon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border-radius: 12px;
+}
+
+.insightCard h4 {
+  margin: 0 0 6px;
+}
+
+.insightCard p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.employeeGrid,
+.reportGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.employeeManager {
+  display: grid;
+  gap: 16px;
+}
+
+.employeeForm {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+}
+
+.employeeInputGroup {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 10px;
+  color: #94a3b8;
+  background: rgba(2, 6, 23, 0.72);
+}
+
+.employeeForm input,
+.employeeForm select {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  color: #fff;
+  background: transparent;
+}
+
+.lightMode .employeeInputGroup {
+  color: #475569;
+  border-color: rgba(15, 23, 42, 0.1);
+  background: #ffffff;
+}
+
+.lightMode .employeeForm input,
+.lightMode .employeeForm select {
+  color: #0f172a;
+}
+
+.employeeForm button {
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 800;
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+}
+
+.employeeCard,
+.reportCard {
+  padding: 20px;
+}
+
+.earlyAccessPage {
+  display: grid;
+  gap: 16px;
+}
+
+.earlyAccessForm {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.earlyAccessForm input,
+.earlyAccessForm select,
+.earlyDateField,
+.passActions select {
+  height: 44px;
+  min-width: 0;
+  padding: 0 14px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 10px;
+  outline: 0;
+  color: #fff;
+  background: rgba(2, 6, 23, 0.72);
+}
+
+.earlyDateField {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.earlyDateField span {
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.earlyDateField input {
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.earlyAccessForm select option,
+.passActions select option {
+  color: #0f172a;
+}
+
+.lightMode .earlyAccessForm input,
+.lightMode .earlyAccessForm select,
+.lightMode .earlyDateField,
+.lightMode .passActions select {
+  color: #0f172a;
+  border-color: rgba(15, 23, 42, 0.1);
+  background: #ffffff;
+}
+
+.lightMode .earlyDateField span {
+  color: #475569;
+}
+
+.approvalToolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 14px;
+}
+
+.approvalToolbar button {
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 800;
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+}
+
+.earlyAccessForm .wideInput {
+  grid-column: span 2;
+}
+
+.earlyAccessForm button {
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 800;
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+}
+
+.earlyPassGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 16px;
+}
+
+.earlyPassCard,
+.emptyPassState {
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.72);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+.lightMode .earlyPassCard,
+.lightMode .emptyPassState {
+  border-color: rgba(15, 23, 42, 0.1);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 34px rgba(15, 23, 42, 0.06);
+}
+
+.earlyPassCard {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+}
+
+.earlyPassTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.earlyPassTop h3 {
+  margin: 10px 0 6px;
+}
+
+.earlyPassTop p,
+.passInstructions {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.earlyPassTop img {
+  width: 118px;
+  height: 118px;
+  padding: 8px;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.earlyStatus {
+  display: inline-flex;
+  padding: 6px 9px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.earlyStatus.Scheduled {
+  color: #38bdf8;
+  background: rgba(14, 165, 233, 0.16);
+}
+
+.earlyStatus.CheckedIn {
+  color: #22c55e;
+  background: rgba(34, 197, 94, 0.16);
+}
+
+.earlyStatus.Cancelled,
+.earlyStatus.Expired {
+  color: #f87171;
+  background: rgba(239, 68, 68, 0.16);
+}
+
+.passMetaGrid {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 8px 12px;
+  padding: 14px;
+  border-radius: 10px;
+  background: rgba(2, 6, 23, 0.36);
+}
+
+.lightMode .passMetaGrid {
+  background: #f8fafc;
+}
+
+.passMetaGrid span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.passMetaGrid strong {
+  min-width: 0;
+  color: #e2e8f0;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.lightMode .passMetaGrid strong {
+  color: #0f172a;
+}
+
+.passActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.passActions select {
+  flex: 1;
+}
+
+.passActions a,
+.passActions button {
+  min-width: 104px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  background: linear-gradient(135deg, #0891b2, #2563eb);
+}
+
+.passActions button {
+  min-width: 128px;
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+}
+
+.passActions .dangerPassBtn {
+  min-width: 88px;
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+}
+
+.emptyPassState {
+  min-height: 180px;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.emptyPassState svg {
+  color: #38bdf8;
+  font-size: 32px;
+}
+
+.employeeIcon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  color: #38bdf8;
+  background: rgba(14, 165, 233, 0.14);
+}
+
+.employeeCardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.deleteEmployeeBtn {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(239, 68, 68, 0.22);
+  border-radius: 10px;
+  color: #f87171;
+  cursor: pointer;
+  background: rgba(239, 68, 68, 0.12);
+}
+
+.employeeCard h3,
+.reportCard h2 {
+  margin: 0 0 8px;
+}
+
+.employeeCard p,
+.settingsList p,
+.reportCard p {
+  color: #94a3b8;
+}
+
+.employeeCard span {
+  color: #22c55e;
+  font-size: 13px;
+}
+
+.reportCard h2 {
+  font-size: 34px;
+}
+
+.settingsList {
+  display: grid;
+  gap: 12px;
+}
+
+.overstayAlertPanel {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+  padding: 18px;
+  border: 1px solid rgba(239, 68, 68, 0.42);
+  border-radius: 14px;
+  background:
+    linear-gradient(135deg, rgba(127, 29, 29, 0.52), rgba(15, 23, 42, 0.92));
+  box-shadow: 0 0 42px rgba(239, 68, 68, 0.18);
+  animation: overstayGlow 1.1s infinite;
+}
+
+.overstayAlertIcon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  color: #fecaca;
+  background: rgba(239, 68, 68, 0.24);
+}
+
+.overstayAlertPanel span {
+  color: #fecaca;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.overstayAlertPanel h2 {
+  margin: 4px 0;
+  color: #fff;
+}
+
+.overstayAlertPanel p {
+  margin: 0;
+  color: #fee2e2;
+}
+
+.overstayAlertPanel button {
+  height: 42px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 900;
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+}
+
+.emptyState {
+  text-align: center;
+  color: #64748b;
+}
+
+.timeStack {
+  display: grid;
+  gap: 4px;
+}
+
+.timeStack small {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.checkoutPage {
+  display: grid;
+  gap: 16px;
+}
+
+.checkoutGrid {
+  display: grid;
+  grid-template-columns: minmax(340px, 0.9fr) minmax(360px, 1.1fr);
+  gap: 16px;
+}
+
+.scannerShell {
+  display: grid;
+  gap: 14px;
+}
+
+.scannerFrame {
+  height: 320px;
+  overflow: hidden;
+  border: 1px solid rgba(56, 189, 248, 0.18);
+  border-radius: 14px;
+  background: rgba(2, 6, 23, 0.72);
+}
+
+.scannerIdle {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 12px;
+  color: #94a3b8;
+}
+
+.scannerIdle svg {
+  color: #38bdf8;
+  font-size: 42px;
+}
+
+.scannerControls {
+  display: grid;
+  gap: 10px;
+}
+
+.scannerControls button,
+.checkoutResult button {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 800;
+  background: linear-gradient(135deg, #0ea5e9, #2563eb);
+}
+
+.scannerControls button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.scannerControls textarea {
+  min-height: 82px;
+  resize: vertical;
+  padding: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 10px;
+  outline: 0;
+  color: #fff;
+  background: rgba(2, 6, 23, 0.72);
+}
+
+.checkoutMessage {
+  padding: 12px;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  border-radius: 12px;
+  color: #bfdbfe;
+  background: rgba(14, 165, 233, 0.12);
+}
+
+.checkoutResult {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid rgba(34, 197, 94, 0.18);
+  border-radius: 14px;
+  background: rgba(22, 163, 74, 0.12);
+}
+
+.checkoutResult span {
+  color: #86efac;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.checkoutResult h3 {
+  margin: 5px 0;
+}
+
+.checkoutResult p {
+  margin: 0;
+  color: #cbd5e1;
+}
+
+.checkoutResult svg {
+  flex: 0 0 auto;
+  padding: 8px;
+  border-radius: 12px;
+  background: #fff;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes overstayPulse {
+  0%,
+  100% {
+    box-shadow: inset 4px 0 0 rgba(239, 68, 68, 0.9);
+  }
+
+  50% {
+    box-shadow: inset 4px 0 0 rgba(254, 202, 202, 1);
+  }
+}
+
+@keyframes overstayGlow {
+  0%,
+  100% {
+    border-color: rgba(239, 68, 68, 0.42);
+  }
+
+  50% {
+    border-color: rgba(254, 202, 202, 0.9);
+  }
+}
+
+@media (max-width: 1180px) {
+  .adminShell {
+    grid-template-columns: 92px 1fr;
+  }
+
+  .brandBlock div:not(.brandIcon),
+  .sideNav button:not(.active) span,
+  .upgradeBox {
+    display: none;
+  }
+
+  .sideNav button {
+    justify-content: center;
+    font-size: 0;
+  }
+
+  .sideNav svg {
+    font-size: 16px;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, minmax(180px, 1fr));
+  }
+
+  .chartsGrid,
+  .bottomGrid,
+  .checkoutGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .adminShell {
+    display: block;
+  }
+
+  .sidebar {
+    position: relative;
+    height: auto;
+  }
+
+  .adminMain {
+    padding: 18px;
+  }
+
+  .topbar {
+    grid-template-columns: 42px 1fr;
+  }
+
+  .topActions {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+
+  .pageHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .employeeForm {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Premium light enterprise theme */
+.adminLoginScreen,
+.adminShell.lightMode {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(37, 99, 235, 0.16), transparent 26%),
+    radial-gradient(circle at 90% 8%, rgba(20, 184, 166, 0.13), transparent 24%),
+    linear-gradient(135deg, #f8fbff, #eef6ff 48%, #f8fafc);
+}
+
+.adminLoginCard,
+.lightMode .sidebar,
+.lightMode .metricCard,
+.lightMode .chartPanel,
+.lightMode .contentPanel,
+.lightMode .employeeCard,
+.lightMode .reportCard,
+.lightMode .earlyPassCard,
+.lightMode .emptyPassState {
+  border: 1px solid rgba(37, 99, 235, 0.11);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 22px 70px rgba(15, 23, 42, 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.adminLoginCard {
+  color: #0f172a;
+}
+
+.loginBadge img,
+.brandIcon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.loginBadge,
+.brandIcon {
+  padding: 8px;
+  color: #2563eb;
+  background: linear-gradient(135deg, #eff6ff, #dbeafe);
+  box-shadow: 0 16px 34px rgba(37, 99, 235, 0.16);
+}
+
+.lightMode .sidebar {
+  background: rgba(255, 255, 255, 0.76);
+}
+
+.lightMode .sideNav button:hover,
+.lightMode .sideNav button.active,
+.sideNav button:hover,
+.sideNav button.active {
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #14b8a6);
+  box-shadow: 0 18px 38px rgba(37, 99, 235, 0.22);
+}
+
+.lightMode .upgradeBox,
+.upgradeBox {
+  border-color: rgba(37, 99, 235, 0.18);
+  background: linear-gradient(135deg, rgba(239, 246, 255, 0.94), rgba(240, 253, 250, 0.9));
+}
+
+.upgradeBox h3 {
+  color: #0f172a;
+}
+
+.upgradeBox p {
+  color: #475569;
+}
+
+.adminMain {
+  padding: 28px 32px 42px;
+}
+
+.topbar,
+.pageHeader {
+  padding: 14px;
+  border: 1px solid rgba(37, 99, 235, 0.09);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.06);
+}
+
+.pageHeader h1 {
+  font-size: 34px;
+}
+
+.metricCard {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.metricCard::after {
+  content: "";
+  position: absolute;
+  inset: auto -20% -45% 35%;
+  height: 90px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.08);
+}
+
+.metricCard:hover,
+.chartPanel:hover,
+.contentPanel:hover,
+.employeeCard:hover,
+.reportCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 28px 70px rgba(15, 23, 42, 0.11);
+}
+
+.lightMode .metricCard p,
+.lightMode .chartHeader span,
+.lightMode .panelHeader p,
+.lightMode .reportCard p {
+  color: #475569;
+}
+
+.lightMode .metricCard h2,
+.lightMode .chartHeader h3,
+.lightMode .panelHeader h3,
+.lightMode .reportCard strong {
+  color: #0f172a;
+}
+
+.lightMode .metricCard span {
+  color: #15803d;
+  font-weight: 800;
+}
+
+.lightMode .pageHeader p,
+.lightMode .brandText p {
+  color: #64748b;
+}
+
+.statsGrid {
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+}
+
+.chartsGrid,
+.bottomGrid,
+.insightGrid {
+  align-items: stretch;
+}
+
+.insightGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.activityFeed {
+  display: grid;
+  gap: 12px;
+}
+
+.activityItem {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(248, 250, 252, 0.82);
+}
+
+.activityDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #f59e0b;
+  box-shadow: 0 0 18px currentColor;
+}
+
+.activityDot.CheckedOut {
+  background: #14b8a6;
+}
+
+.activityDot.Approved {
+  background: #22c55e;
+}
+
+.activityDot.Rejected {
+  background: #ef4444;
+}
+
+.activityItem strong {
+  color: #0f172a;
+}
+
+.activityItem p,
+.activityEmpty {
+  margin: 3px 0 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.activityItem em {
+  color: #2563eb;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 900;
+}
+
+.adminTable {
+  border-collapse: separate;
+  border-spacing: 0 8px;
+}
+
+.adminTable th {
+  color: #64748b;
+}
+
+.adminTable td {
+  border-top: 0;
+  background: rgba(248, 250, 252, 0.72);
+}
+
+.adminTable tbody tr td:first-child {
+  border-radius: 12px 0 0 12px;
+}
+
+.adminTable tbody tr td:last-child {
+  border-radius: 0 12px 12px 0;
+}
+
+.reportHero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+  padding: 24px;
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(239, 246, 255, 0.92), rgba(240, 253, 250, 0.86));
+  box-shadow: 0 22px 60px rgba(15, 23, 42, 0.08);
+}
+
+.reportHero span {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.reportHero h2 {
+  margin: 6px 0;
+  color: #0f172a;
+  font-size: 28px;
+}
+
+.reportHero p {
+  max-width: 680px;
+  margin: 0;
+  color: #475569;
+}
+
+.reportHero button {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 12px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 900;
+  background: linear-gradient(135deg, #2563eb, #14b8a6);
+}
+
+.configPage {
+  display: grid;
+  gap: 18px;
+}
+
+.configPage .contentPanel {
+  overflow: hidden;
+}
+
+.configHero,
+.configAlert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 24px;
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(239, 246, 255, 0.94), rgba(240, 253, 250, 0.9));
+  box-shadow: 0 22px 60px rgba(15, 23, 42, 0.08);
+}
+
+.adminShell:not(.lightMode) .configHero,
+.adminShell:not(.lightMode) .configAlert,
+.adminShell:not(.lightMode) .configToggle,
+.adminShell:not(.lightMode) .configPreview,
+.adminShell:not(.lightMode) .configForm input,
+.adminShell:not(.lightMode) .configForm select,
+.adminShell:not(.lightMode) .configForm textarea {
+  border-color: rgba(148, 163, 184, 0.18);
+  color: #e5f0ff;
+  background: rgba(15, 23, 42, 0.92);
+}
+
+.adminShell:not(.lightMode) .configHero {
+  background:
+    radial-gradient(circle at 12% 0%, rgba(37, 99, 235, 0.2), transparent 32%),
+    rgba(15, 23, 42, 0.94);
+}
+
+.adminShell:not(.lightMode) .configHero h2,
+.adminShell:not(.lightMode) .configPreview h3,
+.adminShell:not(.lightMode) .configForm label {
+  color: #f8fafc;
+}
+
+.adminShell:not(.lightMode) .configHero p,
+.adminShell:not(.lightMode) .configHero small,
+.adminShell:not(.lightMode) .configPreview p {
+  color: #cbd5e1;
+}
+
+.adminShell:not(.lightMode) .configForm input::placeholder,
+.adminShell:not(.lightMode) .configForm textarea::placeholder {
+  color: #94a3b8;
+}
+
+.configHero span {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.configHero h2 {
+  margin: 6px 0;
+  color: #0f172a;
+  font-size: 30px;
+}
+
+.configHero p {
+  max-width: 760px;
+  margin: 0;
+  color: #475569;
+}
+
+.configHero button {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 14px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 900;
+  background: linear-gradient(135deg, #2563eb, #14b8a6);
+}
+
+.configAlert {
+  justify-content: flex-start;
+  color: #991b1b;
+  font-weight: 900;
+  background: #fef2f2;
+}
+
+.configGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.configGrid > .contentPanel:first-child {
+  grid-column: 1 / -1;
+}
+
+.dashboardConfigBoard {
+  display: grid;
+  gap: 18px;
+}
+
+.dashboardConfigHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 20px;
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 8% 0%, rgba(37, 99, 235, 0.12), transparent 34%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(239, 246, 255, 0.88));
+}
+
+.dashboardConfigHeader span {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.dashboardConfigHeader h3 {
+  max-width: 760px;
+  margin: 7px 0 0;
+  color: #0f172a;
+  font-size: 22px;
+}
+
+.configMiniMetric {
+  min-width: 130px;
+  display: grid;
+  place-items: center;
+  padding: 14px;
+  border-radius: 16px;
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #14b8a6);
+  box-shadow: 0 18px 38px rgba(37, 99, 235, 0.18);
+}
+
+.configMiniMetric strong {
+  font-size: 26px;
+}
+
+.configMiniMetric small {
+  font-weight: 800;
+}
+
+.configControlGrid {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.5fr) 1fr;
+  gap: 14px;
+}
+
+.configSelectTile,
+.configCluster {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid rgba(37, 99, 235, 0.1);
+  border-radius: 18px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 900;
+  background: rgba(248, 250, 252, 0.86);
+}
+
+.configSelectTile select {
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  border-radius: 12px;
+  color: #0f172a;
+  background: #fff;
+}
+
+.themeSegment {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.themeSegment button {
+  min-height: 40px;
+  border: 1px solid rgba(37, 99, 235, 0.14);
+  border-radius: 12px;
+  color: #334155;
+  cursor: pointer;
+  font-weight: 900;
+  text-transform: capitalize;
+  background: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.themeSegment button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(37, 99, 235, 0.12);
+}
+
+.themeSegment button.active {
+  color: #fff;
+  border-color: transparent;
+  background: linear-gradient(135deg, #2563eb, #14b8a6);
+}
+
+.dashboardConfigSections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.configCluster h4 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 14px;
+}
+
+.compactToggleList {
+  gap: 8px;
+}
+
+.compactToggleList .configToggle {
+  min-height: 40px;
+  padding: 8px 10px;
+}
+
+.dashboardPresetCluster {
+  background:
+    radial-gradient(circle at 6% 0%, rgba(37, 99, 235, 0.12), transparent 34%),
+    linear-gradient(135deg, rgba(239, 246, 255, 0.92), rgba(240, 253, 250, 0.84));
+}
+
+.presetIntro {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.presetIntro span {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.presetIntro h4 {
+  margin-top: 5px;
+}
+
+.presetIntro small {
+  color: #64748b;
+  font-weight: 800;
+}
+
+.dashboardPresetGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.dashboardPresetCard {
+  min-height: 230px;
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  border-radius: 18px;
+  color: #0f172a;
+  text-align: left;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.06);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border 0.22s ease;
+}
+
+.dashboardPresetCard:hover,
+.dashboardPresetCard.active {
+  transform: translateY(-3px);
+  border-color: rgba(37, 99, 235, 0.38);
+  box-shadow: 0 22px 46px rgba(37, 99, 235, 0.14);
+}
+
+.dashboardPresetCard.active {
+  background:
+    linear-gradient(135deg, rgba(239, 246, 255, 0.96), rgba(236, 253, 245, 0.9));
+}
+
+.presetIcon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #14b8a6);
+}
+
+.dashboardPresetCard strong {
+  font-size: 16px;
+}
+
+.dashboardPresetCard p {
+  min-height: 58px;
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.presetBars {
+  height: 54px;
+  display: flex;
+  align-items: end;
+  gap: 7px;
+  padding: 8px;
+  border-radius: 14px;
+  background: rgba(37, 99, 235, 0.06);
+}
+
+.presetBars i {
+  width: 100%;
+  border-radius: 999px 999px 4px 4px;
+  background: linear-gradient(180deg, #2563eb, #14b8a6);
+}
+
+.dashboardPresetCard em {
+  width: max-content;
+  padding: 6px 9px;
+  border-radius: 999px;
+  color: #2563eb;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 900;
+  background: #eff6ff;
+}
+
+.purposeConfigGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.purposeConfigCard {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid rgba(37, 99, 235, 0.1);
+  border-radius: 18px;
+  background:
+    linear-gradient(135deg, rgba(248, 250, 252, 0.94), rgba(239, 246, 255, 0.82));
+}
+
+.purposeConfigCard > div:first-child span {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.purposeConfigCard h4 {
+  margin: 5px 0 0;
+  color: #0f172a;
+}
+
+.addQuestionRow {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.addQuestionRow button,
+.customQuestionPill button {
+  min-height: 40px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 12px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 900;
+  background: linear-gradient(135deg, #2563eb, #14b8a6);
+}
+
+.customQuestionPill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 14px;
+  color: #0f172a;
+  background: rgba(37, 99, 235, 0.07);
+}
+
+.customQuestionPill button {
+  min-height: 34px;
+  background: #ef4444;
+}
+
+.dashboardReminderAlert {
+  color: #0f172a;
+  background: linear-gradient(135deg, #eff6ff, #ecfeff);
+}
+
+.adminShell:not(.lightMode) .dashboardConfigHeader,
+.adminShell:not(.lightMode) .configSelectTile,
+.adminShell:not(.lightMode) .configCluster,
+.adminShell:not(.lightMode) .purposeConfigCard,
+.adminShell:not(.lightMode) .configSelectTile select,
+.adminShell:not(.lightMode) .themeSegment button,
+.adminShell:not(.lightMode) .dashboardPresetCard {
+  border-color: rgba(148, 163, 184, 0.18);
+  color: #e5f0ff;
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.adminShell:not(.lightMode) .dashboardConfigHeader h3,
+.adminShell:not(.lightMode) .configCluster h4,
+.adminShell:not(.lightMode) .dashboardPresetCard strong,
+.adminShell:not(.lightMode) .purposeConfigCard h4,
+.adminShell:not(.lightMode) .customQuestionPill {
+  color: #f8fafc;
+}
+
+.adminShell:not(.lightMode) .dashboardPresetCard p,
+.adminShell:not(.lightMode) .presetIntro small {
+  color: #cbd5e1;
+}
+
+.adminShell:not(.lightMode) .dashboardReminderAlert {
+  color: #e5f0ff;
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.toggleList,
+.configForm {
+  display: grid;
+  gap: 12px;
+}
+
+.configToggle {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid rgba(37, 99, 235, 0.1);
+  border-radius: 14px;
+  color: #0f172a;
+  background: rgba(248, 250, 252, 0.82);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.configToggle:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.08);
+}
+
+.configToggle input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.configToggle i {
+  width: 48px;
+  height: 26px;
+  position: relative;
+  border-radius: 999px;
+  background: #cbd5e1;
+  transition: background 0.2s ease;
+}
+
+.configToggle i::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.2s ease;
+}
+
+.configToggle input:checked + i {
+  background: linear-gradient(135deg, #2563eb, #14b8a6);
+}
+
+.configToggle input:checked + i::after {
+  transform: translateX(22px);
+}
+
+.configForm label {
+  display: grid;
+  gap: 7px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.fieldHint {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.configForm input,
+.configForm select,
+.configForm textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  border-radius: 12px;
+  color: #0f172a;
+  background: rgba(248, 250, 252, 0.92);
+}
+
+.configForm textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.primaryActionButton {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 12px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 800;
+  background: linear-gradient(135deg, #2563eb, #14b8a6);
+  box-shadow: 0 14px 28px rgba(37, 99, 235, 0.18);
+}
+
+.configPreview {
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+  padding: 18px;
+  border: 2px solid #2563eb;
+  border-radius: 18px;
+  text-align: center;
+  background: rgba(248, 250, 252, 0.86);
+}
+
+.configPreview img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.configPreview h3,
+.configPreview p {
+  margin: 0;
+}
+
+.configPreview span {
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 900;
+  background: #eff6ff;
+}
+
+.announcementStrip,
+.reportActions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.noticeCard,
+.directoryCard,
+.roomCard,
+.historyCard,
+.auditItem {
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  border-radius: 16px;
+  color: #0f172a;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+.noticeCard {
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+}
+
+.noticeCard svg {
+  color: #2563eb;
+}
+
+.noticeCard.Urgent {
+  border-color: rgba(239, 68, 68, 0.35);
+  background: #fff1f2;
+}
+
+.noticeCard.Important {
+  border-color: rgba(245, 158, 11, 0.35);
+  background: #fffbeb;
+}
+
+.directoryGrid,
+.roomGrid,
+.historyGrid,
+.announcementList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+}
+
+.directoryCard {
+  position: relative;
+}
+
+.availabilityBadge {
+  width: fit-content;
+  padding: 6px 9px;
+  border-radius: 999px;
+  color: #047857;
+  font-size: 12px;
+  background: #d1fae5;
+}
+
+.availabilityBadge.Busy,
+.availabilityBadge.InMeeting {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.availabilityBadge.OutofOffice {
+  color: #991b1b;
+  background: #fee2e2;
+}
+
+.roomCard strong {
+  font-size: 28px;
+  color: #2563eb;
+}
+
+.roomCard button,
+.noticeCard button,
+.reportActions button {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 12px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 900;
+  background: linear-gradient(135deg, #2563eb, #14b8a6);
+}
+
+.reportActions select {
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid rgba(37, 99, 235, 0.14);
+  border-radius: 12px;
+  color: #0f172a;
+  background: #fff;
+}
+
+.auditList {
+  display: grid;
+  gap: 10px;
+  max-height: 620px;
+  overflow: auto;
+}
+
+@media (max-width: 900px) {
+  .insightGrid,
+  .reportHero,
+  .configHero,
+  .configGrid {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+}
